@@ -1,0 +1,28 @@
+# CodeIgniter 4 .gitignore
+
+# Log Files
+writable/logs/*.log
+# Session Files
+writable/session/*
+# Debugbar Files
+writable/debugbar/*
+
+# Environment files
+.env
+
+# Composer files
+vendor/
+
+# User-specific configuration
+phpcs.xml
+phpunit.xml
+
+# User-specific assets
+public/uploads/*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Database files
+*.sql
